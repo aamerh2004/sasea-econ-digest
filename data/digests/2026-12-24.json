@@ -1,0 +1,1854 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T17:38:00.513538+00:00",
+  "top_headlines": [
+    {
+      "title": "Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict",
+      "link": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
+      "source_name": "Dawn — Business (Pakistan)",
+      "countries": [
+        "Pakistan"
+      ]
+    },
+    {
+      "title": "Pakistan seeks greater textile sourcing from global fashion and retail buyers",
+      "link": "https://www.brecorder.com/news/40455138/pakistan-seeks-greater-textile-sourcing-from-global-fashion-and-retail-buyers",
+      "source_name": "Business Recorder (Pakistan)",
+      "countries": [
+        "Pakistan"
+      ]
+    },
+    {
+      "title": "PH seals $1.85-B new WB loans",
+      "link": "https://business.inquirer.net/627769/ph-seals-1-85-b-new-wb-loans",
+      "source_name": "Philippine Daily Inquirer — Business",
+      "countries": [
+        "Philippines"
+      ]
+    },
+    {
+      "title": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday",
+      "link": "https://www.brecorder.com/news/40455177/asia-rice-indian-rice-export-prices-steady-trading-slows-ahead-of-holiday",
+      "source_name": "Business Recorder (Pakistan)",
+      "countries": [
+        "Bangladesh",
+        "Philippines"
+      ]
+    },
+    {
+      "title": "291 families return to Afghanistan in one week as more than 6,500 patients receive medical treatment",
+      "link": "https://www.ariananews.af/291-families-return-to-afghanistan-in-one-week-as-more-than-6500-patients-receive-medical-treatment/",
+      "source_name": "Ariana News (Afghanistan)",
+      "countries": [
+        "Afghanistan"
+      ]
+    },
+    {
+      "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+      "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+      "source_name": "The New York Times — World",
+      "countries": [
+        "Bangladesh"
+      ]
+    },
+    {
+      "title": "Dubai Developer Azizi in Talks for $900 Million Loan, Bloomberg Reports",
+      "link": "https://www.khaama.com/dubai-azizi-900-million-bank-loan/",
+      "source_name": "Khaama Press (Afghanistan)",
+      "countries": [
+        "Afghanistan"
+      ]
+    }
+  ],
+  "by_country": {
+    "Bangladesh": [
+      {
+        "title": "Pakistan risks losing $2.8bn in EU exports without GSP+: FPCCI",
+        "link": "https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T04:03:50+00:00",
+        "preview": "• Textiles, clothing account for 95pc of projected losses • FBR to start upgrading faceless customs system in January KARACHI: Federation of Pakistan Chambers of Commerce and Industry (FPCCI) President Atif Ikram Sheikh…"
+      },
+      {
+        "title": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday",
+        "link": "https://www.brecorder.com/news/40455177/asia-rice-indian-rice-export-prices-steady-trading-slows-ahead-of-holiday",
+        "source_name": "Business Recorder (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T11:48:34+00:00",
+        "preview": "Indian rice export prices held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of the holidays. India’s 5% broken parboiled variety…"
+      },
+      {
+        "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+        "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+        "source_name": "The New York Times — World",
+        "source_type": "global",
+        "published": "2026-12-24T13:11:49+00:00",
+        "preview": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland."
+      },
+      {
+        "title": "Bangladesh ex-PM Hasina to return home on Saturday by land: aide",
+        "link": "https://www.dawn.com/news/2053283/bangladesh-ex-pm-hasina-to-return-home-on-saturday-by-land-aide",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T18:31:02+00:00",
+        "preview": "Fugitive Bangladeshi ex-prime minister Sheikh Hasina will return home from exile on Saturday by crossing the border from India by land, her political aide told AFP . Despite facing a death sentence , Hasina has…"
+      },
+      {
+        "title": "US third-quarter GDP growth unrevised at 4.3%",
+        "link": "https://www.thedailystar.net/business/news/us-third-quarter-gdp-growth-unrevised-43-4368476",
+        "source_name": "The Daily Star — Business (Bangladesh)",
+        "source_type": "local",
+        "published": "2026-12-24T07:02:48+00:00",
+        "preview": "The economy grew at a 2.2 percent rate in the second quarter"
+      },
+      {
+        "title": "BSEC chief Masud granted senior secretary status",
+        "link": "https://www.thedailystar.net/business/news/bsec-chief-masud-granted-senior-secretary-status-4368651",
+        "source_name": "The Daily Star — Business (Bangladesh)",
+        "source_type": "local",
+        "published": "2026-12-24T11:28:35+00:00",
+        "preview": "In last June, he was appointed chairman of the stock market regulator"
+      },
+      {
+        "title": "Digital banking to remain partly restricted until full cyber clearance: BB",
+        "link": "https://www.thedailystar.net/business/news/digital-banking-remain-partly-restricted-until-full-cyber-clearance-bb-4368556",
+        "source_name": "The Daily Star — Business (Bangladesh)",
+        "source_type": "local",
+        "published": "2026-12-24T08:49:26+00:00",
+        "preview": "Banks restore services in phases, central bank says customer deposits are safe"
+      },
+      {
+        "title": "Crowne Plaza Dhaka Airport to host Christmas, New Year celebrations",
+        "link": "https://www.thedailystar.net/business/organisation-news/news/crowne-plaza-dhaka-airport-host-christmas-new-year-celebrations-4368466",
+        "source_name": "The Daily Star — Business (Bangladesh)",
+        "source_type": "local",
+        "published": "2026-12-24T06:17:54+00:00",
+        "preview": "According to a press release, the hotel has lined up a Christmas Carnival, buffet brunches and dinners at its signature restaurant Mosaic, and a New Year’s Eve Qawwali Night featuring Zaleo"
+      },
+      {
+        "title": "Bangladesh ships first-ever consignment of brown eggs to Bhutan",
+        "link": "https://www.thedailystar.net/business/news/bangladesh-ships-first-ever-consignment-brown-eggs-bhutan-4368821",
+        "source_name": "The Daily Star — Business (Bangladesh)",
+        "source_type": "local",
+        "published": "2026-12-24T14:51:20+00:00",
+        "preview": "PRAN-RFL's Habiganj Agro sends first lot of 315,000 eggs through Burimari"
+      }
+    ],
+    "Pakistan": [
+      {
+        "title": "Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict",
+        "link": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-22T15:33:34+00:00",
+        "preview": "Pakistan and Oman on Tuesday expressed deep concern over the ongoing conflicts in the region and reaffirmed their commitment to continuing efforts towards the peaceful settlement of disputes. The two countries issued a…"
+      },
+      {
+        "title": "Pakistan seeks greater textile sourcing from global fashion and retail buyers",
+        "link": "https://www.brecorder.com/news/40455138/pakistan-seeks-greater-textile-sourcing-from-global-fashion-and-retail-buyers",
+        "source_name": "Business Recorder (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T05:39:43+00:00",
+        "preview": "Pakistan has stepped up its engagement with several prominent international brands, retailers and sourcing companies as it seeks a larger share of the global textile and apparel market. The Ministry of Commerce had…"
+      },
+      {
+        "title": "National Economic Council okays nine projects worth over Rs344bn",
+        "link": "https://www.dawn.com/news/2053395/national-economic-council-okays-nine-projects-worth-over-rs344bn",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T03:45:36+00:00",
+        "preview": "ISLAMABAD: The Executive Committee of the National Economic Council (Ecnec) on Wednesday approved nine development projects at an estimated cost of more than Rs344 billion. The meeting of Ecnec, presided over by Deputy…"
+      },
+      {
+        "title": "Govt offers investors seven-year tariff, market returns in DISCO privatisation push",
+        "link": "https://www.brecorder.com/news/40455171/govt-offers-investors-seven-year-tariff-market-returns-in-disco-privatisation-push",
+        "source_name": "Business Recorder (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T11:46:01+00:00",
+        "preview": "In a key development towards transforming Pakistan’s power distribution sector, the Steering Committee, chaired by Finance Minister Muhammad Aurangzeb, has endorsed the proposed post-privatisation regulatory framework,…"
+      },
+      {
+        "title": "In meeting with Sri Lanka minister, PM calls for intensified cooperation in countering terrorism, narcotics",
+        "link": "https://www.dawn.com/news/2053222/in-meeting-with-sri-lanka-minister-pm-calls-for-intensified-cooperation-in-countering-terrorism-narcotics",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T16:29:18+00:00",
+        "preview": "Prime Minister Shehbaz Sharif called for intensified cooperation in counter-terrorism and anti-narcotics efforts in a meeting with a Sri Lankan minister on Wednesday. Sri Lanka’s Minister of Public Security and…"
+      },
+      {
+        "title": "PTI floats nationalising sugar mills if crisis unsolvable",
+        "link": "https://www.dawn.com/news/2053150/pti-floats-nationalising-sugar-mills-if-crisis-unsolvable",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T02:05:28+00:00",
+        "preview": "ISLAMABAD: The opposition PTI on Tuesday suggested that the government nationalise sugar mills if it cannot resolve the industry’s issues as farmers continue to protest over ‘insufficient’ support price. The party also…"
+      },
+      {
+        "title": "PSX: selling continues, KSE-100 settles nearly 250 points lower",
+        "link": "https://www.brecorder.com/news/40455131/psx-selling-continues-kse-100-settles-nearly-250-points-lower",
+        "source_name": "Business Recorder (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T13:57:14+00:00",
+        "preview": "The Pakistan Stock Exchange (PSX) witnessed a volatile trading session on Thursday, with the benchmark KSE-100 Index initially gaining ground before coming under selling pressure during the day, as it settled with a…"
+      },
+      {
+        "title": "Net inflows in Pakistan Investment Bonds, treasury bills total $233m",
+        "link": "https://www.dawn.com/news/2053391/net-inflows-in-pakistan-investment-bonds-treasury-bills-total-233m",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T02:43:11+00:00",
+        "preview": "KARACHI: Despite offering returns of more than 12 per cent, domestic bonds and treasury bills could attract significant investment from only three countries. In less than six months, Pakistan Investment Bonds (PIBs) and…"
+      },
+      {
+        "title": "Apple Pay’s entry into Pakistan opens door wider for global payment players, says BPC country chief",
+        "link": "https://www.brecorder.com/news/40454949/apple-pays-entry-into-pakistan-opens-door-wider-for-global-payment-players-says-bpc-country-chief",
+        "source_name": "Business Recorder (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T09:38:06+00:00",
+        "preview": "Apple Pay’s arrival in Pakistan is doing more than allowing iPhone users to tap to pay. It is encouraging international merchants and payment companies to explore how they can connect with the country’s digital payments…"
+      },
+      {
+        "title": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika",
+        "link": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T10:40:25+00:00",
+        "preview": "Information Minister Attaullah Tarar said on Wednesday that Pakistan targeted terrorist camps and hideouts in Afghanistan’s Paktika province. “In continuation of operation Ghazab-lil Haq and Pakistan’s resolve to…"
+      },
+      {
+        "title": "Pakistan risks losing $2.8bn in EU exports without GSP+: FPCCI",
+        "link": "https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T04:03:50+00:00",
+        "preview": "• Textiles, clothing account for 95pc of projected losses • FBR to start upgrading faceless customs system in January KARACHI: Federation of Pakistan Chambers of Commerce and Industry (FPCCI) President Atif Ikram Sheikh…"
+      },
+      {
+        "title": "Stocks edge lower amid security concerns",
+        "link": "https://www.dawn.com/news/2053387/stocks-edge-lower-amid-security-concerns",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T02:30:50+00:00",
+        "preview": "KARACHI: The Pakistan Stock Exchange (PSX) remained under pressure for a second consecutive session, with investors lacking direction amid a dearth of positive news and growing regional security concerns. Pakistan’s…"
+      },
+      {
+        "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+        "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+        "source_name": "The New York Times — World",
+        "source_type": "global",
+        "published": "2026-12-24T15:05:28+00:00",
+        "preview": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence."
+      },
+      {
+        "title": "Govt increases petrol price by Rs2 per litre, keeps diesel rate unchanged",
+        "link": "https://www.brecorder.com/news/40455187/govt-increases-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged",
+        "source_name": "Business Recorder (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T17:19:33+00:00",
+        "preview": "Pakistan government increased the price of petrol by Rs2 to Rs305 per litre and kept the diesel rate unchanged at Rs314 per litre, effective from Friday, December 25, 2026. The Oil and Gas Regulatory Authority (OGRA)…"
+      },
+      {
+        "title": "Air India expands Mumbai international operations to offset Pakistan airspace closure",
+        "link": "https://www.dawn.com/news/2053463/air-india-expands-mumbai-international-operations-to-offset-pakistan-airspace-closure",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T08:27:15+00:00",
+        "preview": "Air India will significantly expand its international operations from Mumbai to offset operational challenges and costs arising from Pakistan’s closure of airspace to Indian carriers. The carrier’s international routes…"
+      },
+      {
+        "title": "Pakistan, Oman to explore industrial partnerships, expand bilateral trade and investment",
+        "link": "https://www.dawn.com/news/2053439/pakistan-oman-to-explore-industrial-partnerships-expand-bilateral-trade-and-investment",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T03:35:13+00:00",
+        "preview": ""
+      },
+      {
+        "title": "SECP publishes list of illegal deposit-taking offenders for first time",
+        "link": "https://www.brecorder.com/news/40455168/secp-publishes-list-of-illegal-deposit-taking-offenders-for-first-time",
+        "source_name": "Business Recorder (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T11:05:28+00:00",
+        "preview": "The Securities and Exchange Commission of Pakistan (SECP), for the first time, publicly named 82 companies and their executives involved in illegal deposit-taking and fraudulent investment schemes, as it stepped up…"
+      },
+      {
+        "title": "Pakistan claims it did not target civilians in Paktika strike",
+        "link": "https://amu.tv/259499/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T12:25:56+00:00",
+        "preview": "The strikes in Barmal district have drawn sharply conflicting accounts of their targets and casualties. The post Pakistan claims it did not target civilians in Paktika strike appeared first on Amu TV ."
+      },
+      {
+        "title": "Govt relies on exports to bail out cane growers",
+        "link": "https://www.dawn.com/news/2052941/govt-relies-on-exports-to-bail-out-cane-growers",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-22T02:51:17+00:00",
+        "preview": "• ECC approves export of extra 500,000 tonnes of sugar • State-owned TCP to buy 1m tonnes from mills, borrow Rs120bn against govt credit limit • Move comes weeks after policy to deregulate the sugar sector ISLAMABAD:…"
+      },
+      {
+        "title": "IMF says Middle East war has slowed Pakistan's economic recovery, calls for pursuing structural reforms",
+        "link": "https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T05:38:22+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Pakistan rejects India's 'unilateral' legislative changes on delimitation in occupied Kashmir",
+        "link": "https://www.dawn.com/news/2053059/pakistan-rejects-indias-unilateral-legislative-changes-on-delimitation-in-occupied-kashmir",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-22T18:57:06+00:00",
+        "preview": "The Foreign Office (FO) on Tuesday “categorically rejected” recent legislation enacted by New Delhi concerning delimitation and legislative representation in India-occupied Kashmir. India’s president had assented to the…"
+      },
+      {
+        "title": "Pakistan Funeral Blast Kills 13, Injures Dozens in Khyber",
+        "link": "https://www.khaama.com/pakistan-funeral-blast-kills-13-injures-dozens-in-khyber/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T08:03:38+00:00",
+        "preview": "Rescue workers evacuate an injured person following an explosion during a funeral gathering in Qambar Khel village, Khyber Pakhtunkhwa, Pakistan, on December 24, 2026. (Photo/AP) At least 13 people were killed and…"
+      },
+      {
+        "title": "Industrials stocks drag Sri Lankan shares lower",
+        "link": "https://www.brecorder.com/news/40455178/industrials-stocks-drag-sri-lankan-shares-lower",
+        "source_name": "Business Recorder (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T11:50:51+00:00",
+        "preview": "Sri Lankan shares closed down on Thursday, pressured by industrials stocks. The CSE All-Share index declined 0.09% to 20,790.95 points. John Keells Holdings and DFCC Bank were the biggest drag, down 2.56% and 1.37%,…"
+      },
+      {
+        "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
+        "link": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
+        "source_name": "Al Jazeera",
+        "source_type": "global",
+        "published": "2026-12-24T11:11:38+00:00",
+        "preview": "Steve Smith's base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say."
+      },
+      {
+        "title": "Senate panel orders end to wheat blockades, warns Punjab-KP dispute threatens Ramazan supplies",
+        "link": "https://www.dawn.com/news/2053045/senate-panel-orders-end-to-wheat-blockades-warns-punjab-kp-dispute-threatens-ramazan-supplies",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-22T15:28:40+00:00",
+        "preview": "ISLAMABAD: A Senate committee on Tuesday unanimously agreed to ensure the free movement of wheat and flour between provinces, warning that trucks were being intercepted, mills sealed and consignments seized, raising the…"
+      },
+      {
+        "title": "Food minister claims no flour crisis in Punjab",
+        "link": "https://www.dawn.com/news/2053394/food-minister-claims-no-flour-crisis-in-punjab",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T01:49:48+00:00",
+        "preview": "LAHORE: The Punjab government on Wednesday said the province has sufficient wheat reserves and there is no flour crisis. Addressing a joint press conference, Punjab Minister for Agriculture Ashiq Kirmani and Minister…"
+      },
+      {
+        "title": "Afghan airstrike on joint Pakistani intelligence center in North Waziristan; Kabul reports complete destruction of the facility",
+        "link": "https://www.ariananews.af/afghan-airstrike-on-joint-pakistani-intelligence-center-in-north-waziristan-kabul-reports-complete-destruction-of-the-facility/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T04:26:56+00:00",
+        "preview": "According to the ministry, around 60 people were present at the facility, most of whom were reportedly killed or wounded. The post Afghan airstrike on joint Pakistani intelligence center in North Waziristan; Kabul…"
+      },
+      {
+        "title": "Turkiye, Saudi Arabia seek joint production of fighter jets and drones",
+        "link": "https://www.dawn.com/news/2053259/turkiye-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T13:27:48+00:00",
+        "preview": "Turkiye and Saudi Arabia are working towards jointly making warplanes and other military equipment, the government’s defence industry agency said after a visit by a Saudi minister to the manufacturer of the Kaan fighter…"
+      },
+      {
+        "title": "PSX edges higher amid geopolitical uncertainty",
+        "link": "https://www.dawn.com/news/2053142/psx-edges-higher-amid-geopolitical-uncertainty",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T02:59:16+00:00",
+        "preview": "KARACHI: Despite a rebound in oil prices, driven by renewed supply fears as attacks on oil tankers in the Strait of Hormuz escalated, the Pakistan Stock Exchange (PSX) closed in the green on Tuesday, as some investors…"
+      },
+      {
+        "title": "IHC upholds SECP's statutory powers to investigate companies’ financial affairs",
+        "link": "https://www.dawn.com/news/2053430/ihc-upholds-secps-statutory-powers-to-investigate-companies-financial-affairs",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T02:38:05+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Russia calls for diplomatic resolution of disputes between Afghanistan and Pakistan",
+        "link": "https://www.ariananews.af/russia-calls-for-diplomatic-resolution-of-disputes-between-afghanistan-and-pakistan/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T16:33:58+00:00",
+        "preview": "In a statement, the embassy expressed condolences to the families of the victims and wished those injured in the incident a speedy recovery. The post Russia calls for diplomatic resolution of disputes between…"
+      },
+      {
+        "title": "Punjab Revenue Authority, Sindh Revenue Board agree to share tax data",
+        "link": "https://www.dawn.com/news/2053146/punjab-revenue-authority-sindh-revenue-board-agree-to-share-tax-data",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T03:42:26+00:00",
+        "preview": "LAHORE: The Punjab Revenue Authority (PRA) and the Sindh Revenue Board (SRB) have agreed to focus on sharing tax-related data, reforms, the tax collection mechanism, pending cases, and measures to make digital payments…"
+      },
+      {
+        "title": "UNAMA says 8 civilians killed in Pakistan airstrike in Afghanistan",
+        "link": "https://amu.tv/259423/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T12:29:38+00:00",
+        "preview": "Taliban authorities have rejected Pakistan’s account, saying the strikes hit civilian homes in the Dangar Lagad area of Barmal district. The post UNAMA says 8 civilians killed in Pakistan airstrike in Afghanistan…"
+      },
+      {
+        "title": "IMF says governance reforms offer biggest GDP gains for Pakistan",
+        "link": "https://www.dawn.com/news/2053204/imf-says-governance-reforms-offer-biggest-gdp-gains-for-pakistan",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T04:56:08+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Pakistan, Brunei agree to deepen cooperation in fight against drug trafficking",
+        "link": "https://www.dawn.com/news/2053029/pakistan-brunei-agree-to-deepen-cooperation-in-fight-against-drug-trafficking",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-22T13:45:16+00:00",
+        "preview": "ISLAMABAD: Pakistan and Brunei Darussalam on Tuesday agreed to expand cooperation in security, cybercrime, organised and transnational crime, counterterrorism, police training and mutual legal assistance. The…"
+      },
+      {
+        "title": "Pakistan says Afghanistan ports closure has cost $1.5 billion in trade",
+        "link": "https://www.ariananews.af/pakistan-says-afghanistan-ports-closure-has-cost-1-5-billion-in-trade/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-22T05:25:10+00:00",
+        "preview": "The minister added that several industrial units in Balochistan had reportedly shut down following the crossing closures, with most owned by residents of Quetta. The post Pakistan says Afghanistan ports closure has cost…"
+      },
+      {
+        "title": "Regional trade gap widens 28pc in first five months of FY27",
+        "link": "https://www.dawn.com/news/2053206/regional-trade-gap-widens-28pc-in-first-five-months-of-fy27",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T03:59:09+00:00",
+        "preview": ""
+      },
+      {
+        "title": "CCP approves NLC's acquisition of Pakistan National Shipping Corporation",
+        "link": "https://www.dawn.com/news/2053201/ccp-approves-nlcs-acquisition-of-pakistan-national-shipping-corporation",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T03:10:10+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Punjab revises sugarcane price band",
+        "link": "https://www.dawn.com/news/2053149/punjab-revises-sugarcane-price-band",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T02:05:38+00:00",
+        "preview": "LAHORE: In a swift policy reversal just days after fixing a flat rate, the Punjab government has revised the minimum purchase price of sugarcane for the 2026-27 crushing season to a flexible band of Rs400 to Rs425 per…"
+      },
+      {
+        "title": "Is Pakistan Rethinking its Financial Dependence on China?",
+        "link": "https://thediplomat.com/2026/12/is-pakistan-rethinking-its-financial-dependence-on-china/",
+        "source_name": "The Diplomat",
+        "source_type": "global",
+        "published": "2026-12-22T07:41:00+00:00",
+        "preview": "It recently declined a $300 million Chinese commercial loan. What does this mean for a crisis-ridden country that relies on Chinese support to stay afloat?"
+      },
+      {
+        "title": "Maldives and Pakistan Discuss Air and Sea Links to Support Trade and Tourism",
+        "link": "https://corporatemaldives.com/maldives-and-pakistan-discuss-air-and-sea-links-to-support-trade-and-tourism/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-22T07:25:02+00:00",
+        "preview": "Maldives and Pakistan discuss enhancing air, sea links to strengthen trade and tourism cooperation."
+      },
+      {
+        "title": "Perishables, LPG stranded on both sides of Pak-Iran border after closure of Ramdan, Taftan crossings",
+        "link": "https://www.dawn.com/news/2052986/perishables-lpg-stranded-on-both-sides-of-pak-iran-border-after-closure-of-ramdan-taftan-crossings",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-22T03:40:40+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Supreme Court rules TRG share purchase unlawful",
+        "link": "https://www.dawn.com/news/2052938/supreme-court-rules-trg-share-purchase-unlawful",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-22T03:50:39+00:00",
+        "preview": "ISLAMABAD: The Sup­­reme Court on Monday ruled that the acquisition of shares in TRG Pakistan Limited (TRGP) by Greentree Holdings Limited (GTH), funded entirely by Resource Group International Limited (TRGI), violated…"
+      },
+      {
+        "title": "Pakistan proposes Karachi-Malé direct shipping",
+        "link": "https://www.dawn.com/news/2052983/pakistan-proposes-karachi-male-direct-shipping",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-22T03:34:21+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Suicide bombing at funeral in Pakistan kills 14",
+        "link": "https://amu.tv/259462/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T08:53:27+00:00",
+        "preview": "he explosion struck a gathering in the Qambar Khel area of Bara tehsil in Khyber district, part of Khyber Pakhtunkhwa province. The post Suicide bombing at funeral in Pakistan kills 14 appeared first on Amu TV ."
+      },
+      {
+        "title": "Kabul Claims Airstrike on North Waziristan After Pakistani Attacks",
+        "link": "https://www.khaama.com/kabul-claims-airstrike-on-north-waziristan-after-pakistani-attacks/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T04:24:25+00:00",
+        "preview": ": A residential house damaged in Pakistani airstrikes in Barmal district, Paktika province, on December 23, 2026. The Ministry of Defence has claimed that its forces carried out an airstrike on a facility in Pakistan’s…"
+      },
+      {
+        "title": "Karzai condemns Pakistan strike in Paktika, urges policy change",
+        "link": "https://www.khaama.com/karzai-condemns-pakistan-airstrike-paktika/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T09:04:46+00:00",
+        "preview": "Former Afghan President Hamid Karzai. (Photo: [credit] / File) Former Afghanistan President Hamid Karzai has condemned a Pakistani airstrike in Paktika province and urged Islamabad to reconsider its policies. In a…"
+      },
+      {
+        "title": "Children among 12 people martyred in Pakistani airstrikes in Afghanistan’s Paktika",
+        "link": "https://www.ariananews.af/children-among-12-people-martyred-in-pakistani-airstrikes-in-afghanistans-paktika/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T04:09:11+00:00",
+        "preview": "Fitrat warned that the Islamic Emirate would avenge the attack. The post Children among 12 people martyred in Pakistani airstrikes in Afghanistan’s Paktika first appeared on Ariana News | Afghanistan News ."
+      }
+    ],
+    "Afghanistan": [
+      {
+        "title": "In meeting with Sri Lanka minister, PM calls for intensified cooperation in countering terrorism, narcotics",
+        "link": "https://www.dawn.com/news/2053222/in-meeting-with-sri-lanka-minister-pm-calls-for-intensified-cooperation-in-countering-terrorism-narcotics",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T16:29:18+00:00",
+        "preview": "Prime Minister Shehbaz Sharif called for intensified cooperation in counter-terrorism and anti-narcotics efforts in a meeting with a Sri Lankan minister on Wednesday. Sri Lanka’s Minister of Public Security and…"
+      },
+      {
+        "title": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika",
+        "link": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-23T10:40:25+00:00",
+        "preview": "Information Minister Attaullah Tarar said on Wednesday that Pakistan targeted terrorist camps and hideouts in Afghanistan’s Paktika province. “In continuation of operation Ghazab-lil Haq and Pakistan’s resolve to…"
+      },
+      {
+        "title": "Stocks edge lower amid security concerns",
+        "link": "https://www.dawn.com/news/2053387/stocks-edge-lower-amid-security-concerns",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T02:30:50+00:00",
+        "preview": "KARACHI: The Pakistan Stock Exchange (PSX) remained under pressure for a second consecutive session, with investors lacking direction amid a dearth of positive news and growing regional security concerns. Pakistan’s…"
+      },
+      {
+        "title": "291 families return to Afghanistan in one week as more than 6,500 patients receive medical treatment",
+        "link": "https://www.ariananews.af/291-families-return-to-afghanistan-in-one-week-as-more-than-6500-patients-receive-medical-treatment/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T16:17:23+00:00",
+        "preview": "Afghanistan’s High Commission for Addressing Migrants’ Problems has announced that 291 families, comprising 1,280 people, forcibly returned to the country through various border crossings over the past week. According…"
+      },
+      {
+        "title": "Dubai Developer Azizi in Talks for $900 Million Loan, Bloomberg Reports",
+        "link": "https://www.khaama.com/dubai-azizi-900-million-bank-loan/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T13:39:31+00:00",
+        "preview": "Azizi Venice development in Dubai South, United Arab Emirates. (Photo/Azizi Group) Dubai-based construction company Azizi is in talks to secure $900 million in financing from Standard Chartered Bank and other lenders,…"
+      },
+      {
+        "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+        "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+        "source_name": "The New York Times — World",
+        "source_type": "global",
+        "published": "2026-12-23T16:35:58+00:00",
+        "preview": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi."
+      },
+      {
+        "title": "22 US Lawmakers Urge Trump to Resume Afghan Visas, Restore Travel Exemption",
+        "link": "https://www.khaama.com/us-lawmakers-resume-afghan-siv-travel-exemption/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T09:43:04+00:00",
+        "preview": "AfghanEvac President Shawn VanDiver says US government agencies should be held accountable for failures in security screening follow-up. A bipartisan group of 22 US lawmakers has urged President Donald Trump’s…"
+      },
+      {
+        "title": "Pakistan claims it did not target civilians in Paktika strike",
+        "link": "https://amu.tv/259499/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T12:25:56+00:00",
+        "preview": "The strikes in Barmal district have drawn sharply conflicting accounts of their targets and casualties. The post Pakistan claims it did not target civilians in Paktika strike appeared first on Amu TV ."
+      },
+      {
+        "title": "Deadly blast at funeral gathering in Khyber Pakhtunkhwa kills at least 10, injures 12",
+        "link": "https://www.ariananews.af/deadly-blast-at-funeral-gathering-in-khyber-pakhtunkhwa-kills-at-least-10-injures-12/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T09:02:57+00:00",
+        "preview": "Rescue teams, including ambulances and disaster response units, were deployed to the scene to assist victims and transport the injured to nearby medical facilities. The post Deadly blast at funeral gathering in Khyber…"
+      },
+      {
+        "title": "DHS invokes watchdog report to criticize vetting of Afghans admitted under Biden",
+        "link": "https://amu.tv/259454/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T08:28:44+00:00",
+        "preview": "“We’ve known all along that effective vetting was virtually nonexistent during the four long years of Biden’s open borders,” Mullin said. The post DHS invokes watchdog report to criticize vetting of Afghans admitted…"
+      },
+      {
+        "title": "Uzbekistan’s Exports to Afghanistan Reach $2 Billion in 2026",
+        "link": "https://www.khaama.com/uzbekistan-exports-afghanistan-2-billion-2026-2/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T06:47:51+00:00",
+        "preview": "Uzbekistan’s exports to Afghanistan reportedly reached $2 billion in 2026, according to the head of the country’s Exporters Association. (Photo: Bakhtar News Agency) Uzbekistan’s exports to Afghanistan reached $2…"
+      },
+      {
+        "title": "Muttaqi and Turkmenistan’s foreign minister discuss economic and transport cooperation",
+        "link": "https://www.ariananews.af/muttaqi-and-turkmenistans-foreign-minister-discuss-economic-and-transport-cooperation/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T13:18:17+00:00",
+        "preview": "Muttaqi welcomed the completion of pipeline-laying work on the TAPI project from the Turkmenistan border to Herat, describing the progress in relations between the two countries as significant. The post Muttaqi and…"
+      },
+      {
+        "title": "Uzbekistan Sends 240 Tonnes of Humanitarian Aid to Afghanistan",
+        "link": "https://www.khaama.com/uzbekistan-humanitarian-aid-afghanistan-240-tonnes/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T05:11:13+00:00",
+        "preview": "Twenty trucks carrying 240 tonnes of food, medicines and medical equipment arrive in Balkh province from Uzbekistan on December 23. Uzbekistan has delivered 240 tonnes of humanitarian aid to Afghanistan in 20 trucks,…"
+      },
+      {
+        "title": "Pakistan Funeral Blast Kills 13, Injures Dozens in Khyber",
+        "link": "https://www.khaama.com/pakistan-funeral-blast-kills-13-injures-dozens-in-khyber/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T08:03:38+00:00",
+        "preview": "Rescue workers evacuate an injured person following an explosion during a funeral gathering in Qambar Khel village, Khyber Pakhtunkhwa, Pakistan, on December 24, 2026. (Photo/AP) At least 13 people were killed and…"
+      },
+      {
+        "title": "Taliban morality law fuels abuse and surveillance, rights group says",
+        "link": "https://amu.tv/259496/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T12:10:42+00:00",
+        "preview": "Rawadari said its findings were based on interviews with 32 victims and eyewitnesses — 18 women and 14 men — in 13 provinces. The post Taliban morality law fuels abuse and surveillance, rights group says appeared first…"
+      },
+      {
+        "title": "Taliban ban on women NGO workers enters fourth year",
+        "link": "https://amu.tv/259481/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T10:49:09+00:00",
+        "preview": "The anniversary comes as women’s participation in workforce remains extremely low. U.N. Women says only 7 percent of women in Afghanistan are employed. The post Taliban ban on women NGO workers enters fourth year…"
+      },
+      {
+        "title": "Afghan airstrike on joint Pakistani intelligence center in North Waziristan; Kabul reports complete destruction of the facility",
+        "link": "https://www.ariananews.af/afghan-airstrike-on-joint-pakistani-intelligence-center-in-north-waziristan-kabul-reports-complete-destruction-of-the-facility/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T04:26:56+00:00",
+        "preview": "According to the ministry, around 60 people were present at the facility, most of whom were reportedly killed or wounded. The post Afghan airstrike on joint Pakistani intelligence center in North Waziristan; Kabul…"
+      },
+      {
+        "title": "Saleh claims ‘Taliban torture’ led to Mahmood Habibi’s death",
+        "link": "https://amu.tv/259474/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T09:41:48+00:00",
+        "preview": "The State Department said Wednesday, Dec. 23, that Habibi’s death had been confirmed through DNA testing. The post Saleh claims ‘Taliban torture’ led to Mahmood Habibi’s death appeared first on Amu TV ."
+      },
+      {
+        "title": "After the Earthquake, Four Kunar Families Rebuild for a Warmer Winter",
+        "link": "https://www.khaama.com/kunar-earthquake-survivors-rebuild-homes-winter/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T03:43:12+00:00",
+        "preview": "Four families in Kunar lost loved ones and homes in the August 2025 earthquake. After a winter in tents, they describe what a safe, warm house would mean. The post After the Earthquake, Four Kunar Families Rebuild for a…"
+      },
+      {
+        "title": "Russia calls for diplomatic resolution of disputes between Afghanistan and Pakistan",
+        "link": "https://www.ariananews.af/russia-calls-for-diplomatic-resolution-of-disputes-between-afghanistan-and-pakistan/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T16:33:58+00:00",
+        "preview": "In a statement, the embassy expressed condolences to the families of the victims and wished those injured in the incident a speedy recovery. The post Russia calls for diplomatic resolution of disputes between…"
+      },
+      {
+        "title": "Germany contributes €2 million to Afghanistan humanitarian fund",
+        "link": "https://www.khaama.com/germany-2-million-afghanistan-humanitarian-fund/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T11:51:55+00:00",
+        "preview": "Germany has contributed €2 million to the Afghanistan Humanitarian Fund to support vulnerable communities. (Photo: File) Germany has contributed €2 million (about $2.16 million) to the Afghanistan Humanitarian Fund to…"
+      },
+      {
+        "title": "UNAMA says 8 civilians killed in Pakistan airstrike in Afghanistan",
+        "link": "https://amu.tv/259423/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T12:29:38+00:00",
+        "preview": "Taliban authorities have rejected Pakistan’s account, saying the strikes hit civilian homes in the Dangar Lagad area of Barmal district. The post UNAMA says 8 civilians killed in Pakistan airstrike in Afghanistan…"
+      },
+      {
+        "title": "Pakistan, Brunei agree to deepen cooperation in fight against drug trafficking",
+        "link": "https://www.dawn.com/news/2053029/pakistan-brunei-agree-to-deepen-cooperation-in-fight-against-drug-trafficking",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-22T13:45:16+00:00",
+        "preview": "ISLAMABAD: Pakistan and Brunei Darussalam on Tuesday agreed to expand cooperation in security, cybercrime, organised and transnational crime, counterterrorism, police training and mutual legal assistance. The…"
+      },
+      {
+        "title": "Azizi Developments to explore $900 million in financing",
+        "link": "https://www.ariananews.af/azizi-developments-to-explore-900-million-in-financing/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T11:49:51+00:00",
+        "preview": "The financing effort comes as borrowing conditions in the UAE property market tighten, with some private credit lenders seeking higher interest rates. The post Azizi Developments to explore $900 million in financing…"
+      },
+      {
+        "title": "Turkey sends 801 tonnes of aid to Afghanistan by train",
+        "link": "https://www.khaama.com/turkey-sends-801-tonnes-aid-afghanistan-train/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T11:12:12+00:00",
+        "preview": "Turkey’s 26th humanitarian aid train carrying 801 tonnes of relief supplies departs from Ankara for Afghanistan on December 22, 2026. (Photo: Anadolu Agency) A train carrying 801 tonnes of humanitarian aid for…"
+      },
+      {
+        "title": "From Online Classrooms to Global Debates: Afghan Girls Find Their Voices",
+        "link": "https://www.khaama.com/afghan-girls-international-debate-education/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T10:10:48+00:00",
+        "preview": "An online debate training session. (Photo submitted by Anh La, debate organiser) With only four days to prepare, Sahar, a 17-year-old girl living in Kabul, faced her first international debate competition alongside…"
+      },
+      {
+        "title": "Clint Eastwood, legendary Hollywood actor and director, dies at 96",
+        "link": "https://www.khaama.com/clint-eastwood-dies-at-96/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T08:38:15+00:00",
+        "preview": "Clint Eastwood, the Hollywood actor and Oscar-winning director known for his roles in Westerns and the Dirty Harry films. (Photo: United Artists, via Getty Images) American actor, director and producer Clint Eastwood,…"
+      },
+      {
+        "title": "Kazakhstan, Uzbekistan and UAE form joint working group to develop Trans-Afghan Railway",
+        "link": "https://www.ariananews.af/kazakhstan-uzbekistan-and-uae-form-joint-working-group-to-develop-trans-afghan-railway/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T06:28:41+00:00",
+        "preview": "Kazakhstan, Uzbekistan and the United Arab Emirates have established a joint working group to advance the Trans-Afghan railway project. Kazakhstan’s Deputy Prime Minister and Minister of Transport, Asel Zhanasova,…"
+      },
+      {
+        "title": "Pakistan says Afghanistan ports closure has cost $1.5 billion in trade",
+        "link": "https://www.ariananews.af/pakistan-says-afghanistan-ports-closure-has-cost-1-5-billion-in-trade/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-22T05:25:10+00:00",
+        "preview": "The minister added that several industrial units in Balochistan had reportedly shut down following the crossing closures, with most owned by residents of Quetta. The post Pakistan says Afghanistan ports closure has cost…"
+      },
+      {
+        "title": "Afghanistan and Iran stress implementation of agreements and expansion of bilateral cooperation",
+        "link": "https://www.ariananews.af/afghanistan-and-iran-stress-implementation-of-agreements-and-expansion-of-bilateral-cooperation/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-22T16:52:08+00:00",
+        "preview": "Amir Khan Muttaqi, Foreign Minister of the Islamic Emirate of Afghanistan, stressed the implementation of agreements between the two countries and the expansion of bilateral cooperation during a meeting with Mohammad…"
+      },
+      {
+        "title": "Afghan deputy minister of transport travels to Tajikistan for talks",
+        "link": "https://www.ariananews.af/afghan-deputy-minister-of-transport-travels-to-tajikistan-for-talks/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-22T06:14:57+00:00",
+        "preview": "Fathullah Mansoor, Deputy Minister for Aviation Operations at the Afghan Ministry of Transport and Aviation, has travelled to Dushanbe, the capital of Tajikistan, at the official invitation of the Tajik government. In a…"
+      },
+      {
+        "title": "Afghanistan, Turkmenistan agree to renew electricity import contract for 2027",
+        "link": "https://www.ariananews.af/afghanistan-turkmenistan-agree-to-renew-electricity-import-contract-for-2027/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-22T05:45:39+00:00",
+        "preview": "Afghanistan and Turkmenistan have agreed to renew their electricity purchase agreement for 2027, with the new contract expected to be signed in the near future, Da Afghanistan Breshna Sherkat (DABS) said. DABS Chief…"
+      },
+      {
+        "title": "Supreme Court rules TRG share purchase unlawful",
+        "link": "https://www.dawn.com/news/2052938/supreme-court-rules-trg-share-purchase-unlawful",
+        "source_name": "Dawn — Business (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-22T03:50:39+00:00",
+        "preview": "ISLAMABAD: The Sup­­reme Court on Monday ruled that the acquisition of shares in TRG Pakistan Limited (TRGP) by Greentree Holdings Limited (GTH), funded entirely by Resource Group International Limited (TRGI), violated…"
+      },
+      {
+        "title": "Suicide bombing at funeral in Pakistan kills 14",
+        "link": "https://amu.tv/259462/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T08:53:27+00:00",
+        "preview": "he explosion struck a gathering in the Qambar Khel area of Bara tehsil in Khyber district, part of Khyber Pakhtunkhwa province. The post Suicide bombing at funeral in Pakistan kills 14 appeared first on Amu TV ."
+      },
+      {
+        "title": "Zohal Harouni: Restaurant Worker Collects Winter Clothes for Kabul’s Street Children",
+        "link": "https://www.khaama.com/kabul-woman-winter-clothing-campaign-street-children/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T12:45:01+00:00",
+        "preview": "Zohal Harouni, a restaurant worker in Kabul. (Photo: Supplied) Winter in Kabul brings additional hardships for children who work on the streets, many of whom lack warm clothing and proper footwear. Wearing thin clothes…"
+      },
+      {
+        "title": "Kabul Claims Airstrike on North Waziristan After Pakistani Attacks",
+        "link": "https://www.khaama.com/kabul-claims-airstrike-on-north-waziristan-after-pakistani-attacks/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T04:24:25+00:00",
+        "preview": ": A residential house damaged in Pakistani airstrikes in Barmal district, Paktika province, on December 23, 2026. The Ministry of Defence has claimed that its forces carried out an airstrike on a facility in Pakistan’s…"
+      },
+      {
+        "title": "Who Is Catherine Pollard, the First Woman Set to Lead the United Nations?",
+        "link": "https://www.khaama.com/catherine-pollard-first-woman-lead-un/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T09:25:57+00:00",
+        "preview": "Catherine Pollard, the first woman appointed to lead the United Nations as caretaker secretary-general. (Photo: UN) Catherine Pollard will become the first woman to lead the United Nations when she takes office as…"
+      },
+      {
+        "title": "Ahmad Hassanzada Faces Up to 21 Years in US Child Sex Abuse Case",
+        "link": "https://www.khaama.com/ahmad-hassanzada-faces-up-to-21-years-in-us-child-sex-abuse-case/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T08:46:44+00:00",
+        "preview": "Ahmad Hassanzada competes during Dana White’s Contender Series in September 2024. (Photo: Chris Unger/Zuffa LLC) Former Afghan mixed martial arts fighter Ahmad Hassanzada and his 23-year-old roommate, Khairullah Kakar,…"
+      },
+      {
+        "title": "Four wounded in Paktika strike taken to Kabul hospital",
+        "link": "https://amu.tv/259446/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-24T07:01:20+00:00",
+        "preview": "The patients, including a 7-month-old baby, were transferred to EMERGENCY hospital in Kabul about 16 hours after the attack in Paktika. The post Four wounded in Paktika strike taken to Kabul hospital appeared first on…"
+      },
+      {
+        "title": "Karzai condemns Pakistan strike in Paktika, urges policy change",
+        "link": "https://www.khaama.com/karzai-condemns-pakistan-airstrike-paktika/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T09:04:46+00:00",
+        "preview": "Former Afghan President Hamid Karzai. (Photo: [credit] / File) Former Afghanistan President Hamid Karzai has condemned a Pakistani airstrike in Paktika province and urged Islamabad to reconsider its policies. In a…"
+      },
+      {
+        "title": "US confirms Mahmood Shah Habibi is dead",
+        "link": "https://amu.tv/259425/",
+        "source_name": "Amu TV (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T14:20:38+00:00",
+        "preview": "State Department spokesman Tommy Pigott said in a statement Wednesday that the US government had verified Habibi’s death earlier in the week. The post US confirms Mahmood Shah Habibi is dead appeared first on Amu TV ."
+      },
+      {
+        "title": "US Confirms Death of Former Afghanistan Aviation Chief Mahmood Shah Habibi",
+        "link": "https://www.khaama.com/us-confirms-death-of-former-afghanistan-aviation-chief-mahmood-shah-habibi/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T13:16:25+00:00",
+        "preview": "Mahmood Shah Habibi, former head of Afghanistan’s Civil Aviation Authority, disappeared in Kabul in August 2022. (Photo/File) The United States has confirmed the death of Mahmood Shah Habibi, an Afghan-American citizen…"
+      },
+      {
+        "title": "Archaeologists Discover 2,300-Year-Old Mosaic at Aristotle’s School",
+        "link": "https://www.khaama.com/rare-ancient-mosaic-aristotle-alexander-great-school/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T10:32:22+00:00",
+        "preview": "The newly discovered ancient mosaic, made from thousands of small natural pebbles more than 2,300 years ago. (Photo: Greek Ministry of Culture) Archaeologists in northern Greece have uncovered a rare 2,300-year-old…"
+      },
+      {
+        "title": "Children among 12 people martyred in Pakistani airstrikes in Afghanistan’s Paktika",
+        "link": "https://www.ariananews.af/children-among-12-people-martyred-in-pakistani-airstrikes-in-afghanistans-paktika/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T04:09:11+00:00",
+        "preview": "Fitrat warned that the Islamic Emirate would avenge the attack. The post Children among 12 people martyred in Pakistani airstrikes in Afghanistan’s Paktika first appeared on Ariana News | Afghanistan News ."
+      },
+      {
+        "title": "Argentina Sentences Six Over Diego Maradona’s Death",
+        "link": "https://www.khaama.com/argentina-sentences-six-over-diego-maradonas-death/",
+        "source_name": "Khaama Press (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T08:00:57+00:00",
+        "preview": "Leopoldo Luque, Diego Maradona’s personal doctor, attends court proceedings in San Isidro, Argentina, ahead of the verdict in the case over the football legend’s death. (Photo: Reuters) An Argentine court has convicted…"
+      },
+      {
+        "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
+        "link": "https://www.ariananews.af/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-23T04:29:01+00:00",
+        "preview": "Trump said after speaking to Eisenkot that he believed Israel would be granting land ​back to Syria, praising the country's leader Ahmed al-Sharaa as \"one of the big success stories in the Middle East.\" The post Trump…"
+      },
+      {
+        "title": "WHO: 146,000 people reached with health awareness campaigns in Afghanistan",
+        "link": "https://www.ariananews.af/who-146000-people-reached-with-health-awareness-campaigns-in-afghanistan/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-22T11:18:41+00:00",
+        "preview": "In a statement, the organization said its online awareness campaigns also reached around 500,000 people across the country. The post WHO: 146,000 people reached with health awareness campaigns in Afghanistan first…"
+      },
+      {
+        "title": "Afghanistan Premier League rescheduled to begin on January 7 in Sharjah",
+        "link": "https://www.ariananews.af/afghanistan-premier-league-rescheduled-to-begin-on-january-7-in-sharjah/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-22T09:49:32+00:00",
+        "preview": "In a joint statement, the boards said the revised date would allow more time to finalize preparations, including venue arrangements, logistics, broadcasting and the fan experience. The post Afghanistan Premier League…"
+      },
+      {
+        "title": "China and Central Asian countries emphasize constructive cooperation with Afghanistan",
+        "link": "https://www.ariananews.af/china-and-central-asian-countries-emphasize-constructive-cooperation-with-afghanistan/",
+        "source_name": "Ariana News (Afghanistan)",
+        "source_type": "local",
+        "published": "2026-12-22T06:40:55+00:00",
+        "preview": "The foreign ministers of China and five Central Asian countries have emphasized continuing constructive and practical cooperation with Afghanistan, saying a peaceful, stable and prosperous Afghanistan, free from…"
+      }
+    ],
+    "Nepal": [
+      {
+        "title": "New Israel PM Eisenkot in US to befriend Trump and reverse dwindling support",
+        "link": "https://www.dawn.com/news/2053010/new-israel-pm-eisenkot-in-us-to-befriend-trump-and-reverse-dwindling-support",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-22T14:53:49+00:00",
+        "preview": "Israel’s new prime minister, Gadi Eisenkot, on Tuesday opened a quick visit to the United States in hopes of reversing dwindling support and earning the friendship of President Donald Trump, a close partner of his…"
+      },
+      {
+        "title": "Bodies of four Nepali UN troops killed in Israeli strike brought home",
+        "link": "https://www.dawn.com/news/2053419/bodies-of-four-nepali-un-troops-killed-in-israeli-strike-brought-home",
+        "source_name": "Dawn — World (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T04:11:25+00:00",
+        "preview": "KATHMANDU: Grieving relatives broke down in tears on Wednesday as the bodies of four Nepali UN peacekeepers killed in an Israeli strike in Syria last week were brought home to Kathmandu. Prime Minister Balendra Shah…"
+      },
+      {
+        "title": "The Stories That Stood Out in South Asia This Year",
+        "link": "https://foreignpolicy.com/2026/12/23/south-asia-year-review-india-cockroach-pakistan-iran-nepal-floods/",
+        "source_name": "Foreign Policy",
+        "source_type": "global",
+        "published": "2026-12-23T15:45:09+00:00",
+        "preview": "The year in review, from India’s protests to Nepal’s floods."
+      },
+      {
+        "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+        "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+        "source_name": "The New York Times — World",
+        "source_type": "global",
+        "published": "2026-12-22T18:31:08+00:00",
+        "preview": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods."
+      }
+    ],
+    "Bhutan": [
+      {
+        "title": "Cómo leer una reseña de casino sin tragarse el marketing",
+        "link": "https://businessbhutan.bt/como-leer-una-resena-de-casino-sin-tragarse-el-marketing/?utm_source=rss&utm_medium=rss&utm_campaign=como-leer-una-resena-de-casino-sin-tragarse-el-marketing",
+        "source_name": "Business Bhutan",
+        "source_type": "local",
+        "published": "2026-12-24T02:59:00+00:00",
+        "preview": "La regla más importante al leer una reseña de casino es esta: la reseña no sustituye a los términos y […]"
+      },
+      {
+        "title": "Optimiser son temps avec l’application 1win sur smartphone",
+        "link": "https://businessbhutan.bt/optimiser-son-temps-avec-l-application-1win-sur-smartphone/?utm_source=rss&utm_medium=rss&utm_campaign=optimiser-son-temps-avec-l-application-1win-sur-smartphone",
+        "source_name": "Business Bhutan",
+        "source_type": "local",
+        "published": "2026-12-23T21:37:05+00:00",
+        "preview": "Optimiser son temps avec l’application 1win sur smartphone Sur un smartphone, chaque seconde compte : entre deux transports, une pause […]"
+      },
+      {
+        "title": "Bangladesh ships first-ever consignment of brown eggs to Bhutan",
+        "link": "https://www.thedailystar.net/business/news/bangladesh-ships-first-ever-consignment-brown-eggs-bhutan-4368821",
+        "source_name": "The Daily Star — Business (Bangladesh)",
+        "source_type": "local",
+        "published": "2026-12-24T14:51:20+00:00",
+        "preview": "PRAN-RFL's Habiganj Agro sends first lot of 315,000 eggs through Burimari"
+      },
+      {
+        "title": "Betify Casino – Avis & Bonus exclusif (2026)",
+        "link": "https://businessbhutan.bt/betify-casino-avis-bonus-exclusif-2026-2/?utm_source=rss&utm_medium=rss&utm_campaign=betify-casino-avis-bonus-exclusif-2026-2",
+        "source_name": "Business Bhutan",
+        "source_type": "local",
+        "published": "2026-12-24T12:05:25+00:00",
+        "preview": "Betify Casino – Avis & Bonus exclusif (2026) ▶️ JOUER Содержимое Présentation du casino Betify Avantages et Inconvénients de Betify […]"
+      },
+      {
+        "title": "Najlepsze polskie kasyno online z BLIK – kompleksowy przewodnik",
+        "link": "https://businessbhutan.bt/najlepsze-polskie-kasyno-online-z-blik-kompleksowy-przewodnik/?utm_source=rss&utm_medium=rss&utm_campaign=najlepsze-polskie-kasyno-online-z-blik-kompleksowy-przewodnik",
+        "source_name": "Business Bhutan",
+        "source_type": "local",
+        "published": "2026-12-24T12:05:23+00:00",
+        "preview": "Najlepsze polskie kasyno online z BLIK – kompleksowy przewodnik ▶️ GRAĆ Содержимое Najlepsze polskie kasyno online z BLIK Wybór najlepszych […]"
+      },
+      {
+        "title": "Warum Auszahlungen im Online-Casino dauern und wie du Verzögerungen vermeidest",
+        "link": "https://businessbhutan.bt/warum-auszahlungen-im-online-casino-dauern-und-wie-du-verzogerungen-vermeidest/?utm_source=rss&utm_medium=rss&utm_campaign=warum-auszahlungen-im-online-casino-dauern-und-wie-du-verzogerungen-vermeidest",
+        "source_name": "Business Bhutan",
+        "source_type": "local",
+        "published": "2026-12-24T01:03:44+00:00",
+        "preview": "Die wichtigste Regel lautet: Eine Auszahlung ist kein Knopfdruck, sondern ein Prüfprozess, und die Verifizierung deiner Identität gehört von Anfang […]"
+      },
+      {
+        "title": "Guia completo para entender as odds e os dados exigidos no 1win",
+        "link": "https://businessbhutan.bt/guia-completo-para-entender-as-odds-e-os-dados-exigidos-no-1win/?utm_source=rss&utm_medium=rss&utm_campaign=guia-completo-para-entender-as-odds-e-os-dados-exigidos-no-1win",
+        "source_name": "Business Bhutan",
+        "source_type": "local",
+        "published": "2026-12-24T00:42:36+00:00",
+        "preview": "Guia completo para entender as odds e os dados exigidos no 1win Antes de qualquer aposta, vale entender como a […]"
+      },
+      {
+        "title": "Varför bonus­koden inte fungerar – och så använder du den rätt",
+        "link": "https://businessbhutan.bt/varfor-bonuskoden-inte-fungerar-och-sa-anvander-du-den-ratt/?utm_source=rss&utm_medium=rss&utm_campaign=varfor-bonuskoden-inte-fungerar-och-sa-anvander-du-den-ratt",
+        "source_name": "Business Bhutan",
+        "source_type": "local",
+        "published": "2026-12-23T23:07:27+00:00",
+        "preview": "Tänk dig att du står i kassan på gymmet med ett erbjudande om tre månader till rabatterat pris. Koden i […]"
+      },
+      {
+        "title": "Fremdwährung im Online-Casino: Wo die versteckten Kosten liegen",
+        "link": "https://businessbhutan.bt/fremdwahrung-im-online-casino-wo-die-versteckten-kosten-liegen/?utm_source=rss&utm_medium=rss&utm_campaign=fremdwahrung-im-online-casino-wo-die-versteckten-kosten-liegen",
+        "source_name": "Business Bhutan",
+        "source_type": "local",
+        "published": "2026-12-23T21:02:15+00:00",
+        "preview": "Die Kontowährung ist der Maßstab, in dem ein Casino alle Beträge führt: Einsätze, Guthaben, Boni und Auszahlungen. Sie steht in […]"
+      },
+      {
+        "title": "Guía práctica para mover fondos en 1win sin errores",
+        "link": "https://businessbhutan.bt/guia-practica-para-mover-fondos-en-1win-sin-errores/?utm_source=rss&utm_medium=rss&utm_campaign=guia-practica-para-mover-fondos-en-1win-sin-errores",
+        "source_name": "Business Bhutan",
+        "source_type": "local",
+        "published": "2026-12-23T20:18:01+00:00",
+        "preview": "Guía práctica para mover fondos en 1win sin errores Antes de pensar en apuestas o en giros de casino, conviene […]"
+      },
+      {
+        "title": "Manajemen Waktu Bertaruh Lewat 1win di Android",
+        "link": "https://businessbhutan.bt/manajemen-waktu-bertaruh-lewat-1win-di-android/?utm_source=rss&utm_medium=rss&utm_campaign=manajemen-waktu-bertaruh-lewat-1win-di-android",
+        "source_name": "Business Bhutan",
+        "source_type": "local",
+        "published": "2026-12-23T05:03:25+00:00",
+        "preview": "Manajemen Waktu Bertaruh Lewat 1win di Android Bertaruh lewat ponsel memang praktis, tetapi justru kepraktisan itu sering membuat orang lupa […]"
+      }
+    ],
+    "Maldives": [
+      {
+        "title": "New Aviation Law in the works to ensure safety and security",
+        "link": "https://psmnews.mv/195535",
+        "source_name": "PSM News (Maldives)",
+        "source_type": "local",
+        "published": "2026-12-24T17:34:08+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Requirement for foreign contractors to maintain deposits is a robust decision, Economic Minister states",
+        "link": "https://psmnews.mv/195533",
+        "source_name": "PSM News (Maldives)",
+        "source_type": "local",
+        "published": "2026-12-24T17:18:23+00:00",
+        "preview": ""
+      },
+      {
+        "title": "China Reaffirms Support for Public Services and Urban Development in Maldives",
+        "link": "https://corporatemaldives.com/china-reaffirms-support-for-public-services-and-urban-development-in-maldives/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-24T05:43:21+00:00",
+        "preview": "China reaffirms support for Maldives public services, urban development, hospital, roads and housing projects."
+      },
+      {
+        "title": "Maafaru Airport private jet movements expected to reach 1,000 this year",
+        "link": "https://psmnews.mv/195516",
+        "source_name": "PSM News (Maldives)",
+        "source_type": "local",
+        "published": "2026-12-24T11:23:38+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Maldives records USD 161 million in outward remittances for 2025",
+        "link": "https://psmnews.mv/195498",
+        "source_name": "PSM News (Maldives)",
+        "source_type": "local",
+        "published": "2026-12-24T08:55:52+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Addu businesses to receive unprecedented investment incentives",
+        "link": "https://psmnews.mv/195496",
+        "source_name": "PSM News (Maldives)",
+        "source_type": "local",
+        "published": "2026-12-24T08:30:31+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Ahmed Nasif Appointed Managing Director of Awqaf Investments",
+        "link": "https://corporatemaldives.com/ahmed-nasif-appointed-managing-director-of-awqaf-investments/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-24T05:57:58+00:00",
+        "preview": "Ahmed Nasif named Managing Director of Awqaf Investments, replacing dismissed Yameen Idrees amid ministerial resignation."
+      },
+      {
+        "title": "Dhiraagu Encourages Shareholders to Update Tax Residency Status",
+        "link": "https://corporatemaldives.com/dhiraagu-encourages-shareholders-to-update-tax-residency-status/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-23T07:33:33+00:00",
+        "preview": "Dhiraagu urges shareholders to update tax residency status to ensure correct dividend tax deductions."
+      },
+      {
+        "title": "Customs Amendment Introduces Budget and Financial Reporting Requirements",
+        "link": "https://corporatemaldives.com/customs-amendment-introduces-budget-and-financial-reporting-requirements/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-22T00:28:41+00:00",
+        "preview": "Customs Act amendment grants Finance Minister oversight of audits, revenue systems, and financial reporting requirements."
+      },
+      {
+        "title": "Maldives and Pakistan Discuss Air and Sea Links to Support Trade and Tourism",
+        "link": "https://corporatemaldives.com/maldives-and-pakistan-discuss-air-and-sea-links-to-support-trade-and-tourism/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-22T07:25:02+00:00",
+        "preview": "Maldives and Pakistan discuss enhancing air, sea links to strengthen trade and tourism cooperation."
+      },
+      {
+        "title": "MATI Seeks Dollar Conversion Relief for 94 Resorts in Talks with MMA",
+        "link": "https://corporatemaldives.com/mati-seeks-dollar-conversion-relief-for-94-resorts-in-talks-with-mma/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-22T12:26:25+00:00",
+        "preview": "MATI meets MMA governor seeking relief from 40 per cent dollar conversion rule for resorts."
+      },
+      {
+        "title": "New Law Brings Immigration and Passport Rules Under One Framework",
+        "link": "https://corporatemaldives.com/new-law-brings-immigration-and-passport-rules-under-one-framework/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-22T00:15:03+00:00",
+        "preview": "Maldives ratifies new Immigration Act unifying immigration, border and passport rules under one legal framework."
+      },
+      {
+        "title": "Assessing US-Maldives Ties in 2026",
+        "link": "https://thediplomat.com/2026/12/assessing-us-maldives-ties-in-2026/",
+        "source_name": "The Diplomat",
+        "source_type": "global",
+        "published": "2026-12-22T07:25:00+00:00",
+        "preview": "Repeated U.S. offers of assistance in developing the port at Thilafushi reflect a concerted effort to forestall greater Chinese involvement."
+      },
+      {
+        "title": "Former prisoners to be offered employment through Corrections",
+        "link": "https://psmnews.mv/195523",
+        "source_name": "PSM News (Maldives)",
+        "source_type": "local",
+        "published": "2026-12-24T14:38:51+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Ooredoo launches its 2027 calendar and stamp set",
+        "link": "https://psmnews.mv/195524",
+        "source_name": "PSM News (Maldives)",
+        "source_type": "local",
+        "published": "2026-12-24T14:32:36+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Dhiraagu Unveils Calendar 2027 Celebrating Maldivian Culture and Traditions",
+        "link": "https://corporatemaldives.com/dhiraagu-unveils-calendar-2027-celebrating-maldivian-culture-and-traditions/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-24T12:48:34+00:00",
+        "preview": "Dhiraagu unveiled its Calendar 2027 celebrating Maldivian culture and traditions through detachable postcard illustrations by local artist."
+      },
+      {
+        "title": "President announces reforms to reduce prison sentences through rehabilitation",
+        "link": "https://psmnews.mv/195508",
+        "source_name": "PSM News (Maldives)",
+        "source_type": "local",
+        "published": "2026-12-24T10:23:40+00:00",
+        "preview": ""
+      },
+      {
+        "title": "Maldivian schedules nearly 4,000 domestic flights for school holidays",
+        "link": "https://psmnews.mv/195503",
+        "source_name": "PSM News (Maldives)",
+        "source_type": "local",
+        "published": "2026-12-24T09:26:14+00:00",
+        "preview": ""
+      },
+      {
+        "title": "HIH and Aariana Hospitality International Open Registration for CHT® Programme",
+        "link": "https://corporatemaldives.com/hulhule-island-hotel-and-aariana-hospitality-international-bring-cht-programme-to-maldives-for-the-first-time/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-24T03:44:45+00:00",
+        "preview": "Maldives hosts its first Certified Hospitality Trainer programme in April 2027 at Hulhule Island Hotel."
+      },
+      {
+        "title": "President Ratifies Laws on Digital Services, Identity and Data Protection",
+        "link": "https://corporatemaldives.com/president-ratifies-laws-on-digital-services-identity-and-data-protection/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-24T03:36:11+00:00",
+        "preview": "President Muizzu ratifies three bills establishing digital government services, identity and data protection frameworks."
+      },
+      {
+        "title": "Atmosphere Core Concludes 2026 Internship Programme",
+        "link": "https://corporatemaldives.com/atmosphere-core-concludes-2026-internship-programme/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-23T10:13:21+00:00",
+        "preview": "Atmosphere Core concludes 2026 internship programme, offering three interns practical hospitality experience across key teams."
+      },
+      {
+        "title": "Maldives Secures Third Place at MONIN Cup World Finale in Paris",
+        "link": "https://corporatemaldives.com/maldives-secures-third-place-at-monin-cup-world-finale-in-paris/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-23T07:58:13+00:00",
+        "preview": "Maldivian bartender Nik secures third place at MONIN Cup World Finale in Paris."
+      },
+      {
+        "title": "Property Regulatory Authority Established to Oversee Maldives’ Real Estate Sector",
+        "link": "https://corporatemaldives.com/property-regulatory-authority-established-to-oversee-maldives-real-estate-sector/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-23T06:01:51+00:00",
+        "preview": "Maldives establishes Property Regulatory Authority under new Real Estate Business Act to oversee sector."
+      },
+      {
+        "title": "The Ritz-Carlton Maldives Promotes Ahmed Musthafa to Director of Rooms",
+        "link": "https://corporatemaldives.com/the-ritz-carlton-maldives-promotes-ahmed-musthafa-to-director-of-rooms/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-22T14:02:50+00:00",
+        "preview": "The Ritz-Carlton Maldives promotes veteran Ahmed Musthafa to Director of Rooms overseeing guest operations."
+      },
+      {
+        "title": "Maldives Named Best Wellness Destination at India’s Best Awards 2026",
+        "link": "https://corporatemaldives.com/maldives-named-best-wellness-destination-at-indias-best-awards-2026/",
+        "source_name": "Corporate Maldives",
+        "source_type": "local",
+        "published": "2026-12-22T00:42:19+00:00",
+        "preview": "The Maldives won Best Wellness Destination at Travel + Leisure India's Best Awards 2026."
+      }
+    ],
+    "Philippines": [
+      {
+        "title": "PH seals $1.85-B new WB loans",
+        "link": "https://business.inquirer.net/627769/ph-seals-1-85-b-new-wb-loans",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:10:00+00:00",
+        "preview": "MANILA, Philippines — The World Bank (WB) has approved loans totaling $1.85 billion to help the Philippines translate its new upper-middle-income status into better-paying jobs and more sustainable economic growth. The…"
+      },
+      {
+        "title": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday",
+        "link": "https://www.brecorder.com/news/40455177/asia-rice-indian-rice-export-prices-steady-trading-slows-ahead-of-holiday",
+        "source_name": "Business Recorder (Pakistan)",
+        "source_type": "local",
+        "published": "2026-12-24T11:48:34+00:00",
+        "preview": "Indian rice export prices held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of the holidays. India’s 5% broken parboiled variety…"
+      },
+      {
+        "title": "Gov’t deficit widens but still below ceiling",
+        "link": "https://business.inquirer.net/627773/govt-deficit-widens-but-still-below-ceiling",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:04:00+00:00",
+        "preview": "MANILA, Philippines — The Philippine government’s budget deficit widened in November as spending continued to outpace revenue collections, although the cumulative shortfall remained below the administration’s full-year…"
+      },
+      {
+        "title": "Gov’t sustains rebound in infra spending",
+        "link": "https://business.inquirer.net/627780/govt-sustains-rebound-in-infra-spending",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:24:00+00:00",
+        "preview": "MANILA, Philippines — Government spending on infrastructure rose for a second straight month in October, pointing to a gradual recovery from a flood control scandal that had stalled public works projects and weighed on…"
+      },
+      {
+        "title": "Wisdom and humility needed for agriculture improvement",
+        "link": "https://business.inquirer.net/627778/wisdom-and-humility-needed-for-agriculture-improvement",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:12:00+00:00",
+        "preview": "MANILA, Philippines — For the Philippine agriculture sector to improve, especially in the area of tariff decisions, wisdom and humility are needed. This is requested now from our country‘s economic managers. On Dec. 16,…"
+      },
+      {
+        "title": "Local businesses less pessimistic in November, more optimistic about Q1 2027",
+        "link": "https://business.inquirer.net/627779/local-businesses-less-pessimistic-in-november-more-optimistic-about-q1-2027",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:08:00+00:00",
+        "preview": "MANILA, Philippines — Business pessimism eased in November as firms grew less downbeat about the economy, though high prices, corruption concerns and sluggish growth continued to weigh on sentiment, the Bangko Sentral…"
+      },
+      {
+        "title": "DITO settles P7.6-B overdue interest via shareholder loan",
+        "link": "https://business.inquirer.net/627775/dito-settles-p7-6-b-overdue-interest-via-shareholder-loan",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:22:00+00:00",
+        "preview": "MANILA, Philippines — DITO Telecommunity Corp. has paid in full about P7.6 billion in overdue interest payments that had put the country’s third telecommunications player in default, funded by a subordinated shareholder…"
+      },
+      {
+        "title": "Meat importers push for equal relief",
+        "link": "https://business.inquirer.net/627766/meat-importers-push-for-equal-relief",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:16:00+00:00",
+        "preview": "MANILA, Philippines — The Meat Importers and Traders Association (Mita) has appealed for equal treatment for all licensed importers after the Department of Agriculture (DA) spared meat processors from a 60-day pork…"
+      },
+      {
+        "title": "Home prices rise despite loan slump",
+        "link": "https://business.inquirer.net/627767/home-prices-rise-despite-loan-slump",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:02:00+00:00",
+        "preview": "MANILA, Philippines — Home prices in the Philippines posted their sharpest increase in more than a year in the third quarter despite a significant contraction in housing loans, high interest rates and slow economic…"
+      },
+      {
+        "title": "PH open to free trade deals with UK, Peru",
+        "link": "https://business.inquirer.net/627770/ph-open-to-free-trade-deals-with-uk-peru",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:00:00+00:00",
+        "preview": "MANILA, Philippines — The Philippines is willing to explore free trade talks with the United Kingdom and Peru, making further inroads into European and South American markets. According to Trade Secretary Cristina…"
+      },
+      {
+        "title": "Marcos suspends LPG, kerosene excise taxes for third time in 2026",
+        "link": "https://www.rappler.com/business/lpg-kerosene-excise-tax-suspension-december-2026/",
+        "source_name": "Rappler — Business (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-24T07:50:04+00:00",
+        "preview": "The latest suspension comes as the average price of Dubai crude oil over the preceding month reaches $87.44 per barrel, exceeding the $80-per-barrel threshold"
+      },
+      {
+        "title": "Peza likely hit record investment approvals in 2026",
+        "link": "https://business.inquirer.net/627772/peza-likely-hit-record-investment-approvals-in-2026",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:18:00+00:00",
+        "preview": "MANILA, Philippines — The Philippine Economic Zone Authority (Peza) may have broken its all-time high in investment approvals after securing P6.542 billion in commitments in December, setting the stage for an even more…"
+      },
+      {
+        "title": "IMF sees wider PH 2026 current account deficit",
+        "link": "https://business.inquirer.net/627575/imf-sees-wider-ph-2026-current-account-deficit",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T02:40:00+00:00",
+        "preview": "MANILA, Philippines — The Philippines is expected to post a sizable current account deficit this year, exceeding the central bank’s forecast as a war-driven surge in global oil prices inflated the country’s import bill,…"
+      },
+      {
+        "title": "[In This Economy] Why the 2027 budget is an election budget",
+        "link": "https://www.rappler.com/voices/thought-leaders/in-this-economy-why-2027-election-national-budget/",
+        "source_name": "Rappler — Business (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T12:40:12+00:00",
+        "preview": "By and large, the 2027 budget is shaping up to be more than a business-as-usual budget. It is, in fact, also rightfully called an 'election budget.'"
+      },
+      {
+        "title": "Infrastructure spending up for second straight month in October",
+        "link": "https://bworldonline.com/top-stories/2026/12/23/803113/infrastructure-spending-up-for-second-straight-month-in-october/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T11:33:14+00:00",
+        "preview": "INFRASTRUCTURE spending grew year-on-year for a second straight month in October as the government continued to frontload its expenditure in a bid to accelerate economic recovery, based on data from the Department of…"
+      },
+      {
+        "title": "Tubig Pilipinas holds off P1.82-B follow-on offering",
+        "link": "https://business.inquirer.net/627776/tubig-pilipinas-holds-off-p1-82-b-follow-on-offering",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:20:00+00:00",
+        "preview": "MANILA, Philippines — Tubig Pilipinas Holdings Inc. has deferred its planned follow-on offering of up to P1.82 billion to the second quarter of 2027, citing prevailing market conditions and outstanding requirements from…"
+      },
+      {
+        "title": "PH food service sales seen rising toward P921B in 2027",
+        "link": "https://business.inquirer.net/627762/ph-food-service-sales-seen-rising-toward-p921b-in-2027",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-24T02:14:00+00:00",
+        "preview": "MANILA, Philippines — Philippine food service sales are projected to reach about P921 billion (roughly $14 billion) in 2027 as outlet counts rise despite economic headwinds, according to the US Department of Agriculture…"
+      },
+      {
+        "title": "Infra spending, bargain hunting buoy PSEi",
+        "link": "https://business.inquirer.net/627753/infra-spending-bargain-hunting-buoy-psei",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-23T17:32:39+00:00",
+        "preview": "MANILA, Philippines — Local stocks ended the trading week higher on Wednesday as investors hunted for bargains and welcomed increased government infrastructure spending. The benchmark Philippine Stock Exchange Index…"
+      },
+      {
+        "title": "NG budget deficit balloons in November",
+        "link": "https://bworldonline.com/top-stories/2026/12/23/803202/ng-budget-deficit-balloons-in-november/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T11:36:40+00:00",
+        "preview": "The National Government’s (NG) budget deficit ballooned to P198 billion in November, as spending rose at a double-digit…"
+      },
+      {
+        "title": "PEZA Dec. investment approvals hit P6.542-B; 2026 total exceeds previous record set in 2012",
+        "link": "https://bworldonline.com/economy/2026/12/23/803224/peza-dec-investment-approvals-hit-p6-542-b-2026-total-exceeds-previous-record-set-in-2012/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T11:32:51+00:00",
+        "preview": "The Philippine Economic Zone Authority (PEZA) said it approved P6.542 billion worth of investments in December, bringing 2026 approvals to about P315 billion, exceeding the previous record of P312 billion."
+      },
+      {
+        "title": "JPEPA review to resume next year after missing year-end deadline",
+        "link": "https://bworldonline.com/economy/2026/12/23/803218/jpepa-review-to-resume-next-year-after-missing-year-end-deadline/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T11:29:41+00:00",
+        "preview": "THE Department of Trade and Industry (DTI) said it hopes to continue reviewing of the Philippines-Japan Economic Partnership…"
+      },
+      {
+        "title": "Meat importers seek pork import ban exemption",
+        "link": "https://bworldonline.com/economy/2026/12/23/803228/meat-importers-seek-pork-import-ban-exemption/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T11:26:55+00:00",
+        "preview": "Meat importers said they are seeking an exemption from the Department of Agriculture (DA), which temporarily banned imports…"
+      },
+      {
+        "title": "Peso touches new low as dollar strength persists",
+        "link": "https://business.inquirer.net/627688/peso-touches-new-low-as-dollar-strength-persists",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-23T02:12:00+00:00",
+        "preview": "MANILA, Philippines — The Philippine peso touched another record low level on Tuesday as the US dollar steadied ahead of a closely watched inflation report due this week. The local currency weakened to as low as 64.275…"
+      },
+      {
+        "title": "Treasury sets P1.335-Trillion domestic borrowing program",
+        "link": "https://business.inquirer.net/627687/treasury-sets-p1-335-trillion-domestic-borrowing-program",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-23T02:06:00+00:00",
+        "preview": "MANILA, Philippines — The Marcos administration plans to borrow P1.335 trillion from the domestic market in the first quarter of 2027 to help finance the government’s budget deficit, a slight adjustment from its earlier…"
+      },
+      {
+        "title": "JG Summit eyes 49% in DHL Supply Chain unit",
+        "link": "https://business.inquirer.net/627691/jg-summit-eyes-49-in-dhl-supply-chain-unit",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-23T02:04:00+00:00",
+        "preview": "MANILA, Philippines — JG Summit Holdings Inc. is deepening its push into Philippine logistics through a proposed 49-percent stake in DHL Supply Chain’s local contract logistics unit, though no deal value was disclosed.…"
+      },
+      {
+        "title": "BIR one-time abatement for micro taxpayers extended till June 2027",
+        "link": "https://business.inquirer.net/627750/bir-one-time-abatement-for-micro-taxpayers-extended-till-june-2027",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-23T16:34:42+00:00",
+        "preview": "MANILA, Philippines— The Bureau of Internal Revenue (BIR) has extended the successful implementation of the One-Time Abatement Program for Micro Taxpayers until June 30, 2027. The extension aims to give more micro…"
+      },
+      {
+        "title": "DBM: 2026 growth target stays",
+        "link": "https://business.inquirer.net/627578/dbm-2026-growth-target-stays",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T02:50:00+00:00",
+        "preview": "MANILA, Philippines — The Marcos administration is sticking to its 3.5-percent to 4.5-percent growth target for this year but is reassessing next year’s goal to reflect current economic realities. Speaking to reporters,…"
+      },
+      {
+        "title": "Residential property prices rise at fastest pace since mid-2025",
+        "link": "https://bworldonline.com/top-stories/2026/12/23/803177/residential-property-prices-rise-at-fastest-pace-since-mid-2025/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T11:35:03+00:00",
+        "preview": "PHILIPPINE housing prices rose at their fastest pace in five quarters in the third quarter, as residential property prices rebounded both within and outside the National Capital Region (NCR).the Bangko Sentral ng…"
+      },
+      {
+        "title": "PHL may operate under reenacted budget for 3-4 days in 2027",
+        "link": "https://bworldonline.com/top-stories/2026/12/23/803148/phl-may-operate-under-reenacted-budget-for-3-4-days-in-2027/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T11:34:28+00:00",
+        "preview": "The Philippine government may operate under a reenacted national budget for the first three to four days of…"
+      },
+      {
+        "title": "DoE sets intermediate goal of 30% RE by 2028",
+        "link": "https://bworldonline.com/economy/2026/12/23/803223/doe-sets-intermediate-goal-of-30-re-by-2028/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T11:32:23+00:00",
+        "preview": "The Department of Energy (DoE) said it has an intermediate target of a power generation mix consisting of…"
+      },
+      {
+        "title": "One-time abatement program for micro taxpayers extended to June",
+        "link": "https://bworldonline.com/economy/2026/12/23/803222/one-time-abatement-program-for-micro-taxpayers-extended-to-june/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T11:31:50+00:00",
+        "preview": "THE BUREAU of Internal Revenue (BIR) said it extended its one-time abatement program for micro taxpayers to the end…"
+      },
+      {
+        "title": "Peso inches up vs dollar before Christmas break",
+        "link": "https://bworldonline.com/banking-finance/2026/12/23/803206/peso-inches-up-vs-dollar-before-christmas-break/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T10:06:43+00:00",
+        "preview": "THE PESO continued to inch up against the dollar on Wednesday as traders positioned before a long weekend…"
+      },
+      {
+        "title": "CA confirms Budget chief de Leon; defers Go, Recto appointment",
+        "link": "https://bworldonline.com/the-nation/2026/12/23/803193/ca-confirms-budget-chief-de-leon-defers-go-recto-appointment/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T10:01:15+00:00",
+        "preview": "The Commission on Appointments (CA) on Wednesday confirmed the appointment of Budget Secretary Kim Robert C. de Leon,…"
+      },
+      {
+        "title": "SMC-led group enters post-bidding stage for P15-B Semirara coal deal",
+        "link": "https://bworldonline.com/corporate/2026/12/23/803175/smc-led-group-enters-post-bidding-stage-for-p15-b-semirara-coal-deal/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T09:51:11+00:00",
+        "preview": "The consortium led by San Miguel Corp. (SMC) has advanced to the post-bidding stage for the P15-billion Semirara coal contract after being named the highest-rated qualified bidder by the Department of Energy (DoE)."
+      },
+      {
+        "title": "Grand Plaza renews Heritage Hotel management deal through 2031",
+        "link": "https://bworldonline.com/corporate/2026/12/23/803172/grand-plaza-renews-heritage-hotel-management-deal-through-2031/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T09:47:24+00:00",
+        "preview": "Grand Plaza Hotel Corp. has renewed its management agreement with Elite Hotel Management Services Pte. Ltd. for the…"
+      },
+      {
+        "title": "SM expands waste reduction measures across retail, property businesses",
+        "link": "https://bworldonline.com/corporate/2026/12/23/803171/sm-expands-waste-reduction-measures-across-retail-property-businesses/",
+        "source_name": "BusinessWorld (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-23T09:43:31+00:00",
+        "preview": "SM Investments Corp. (SMIC) is expanding waste reduction initiatives across its retail and property businesses, focusing on reducing…"
+      },
+      {
+        "title": "PSEi rebounds on bargain hunting",
+        "link": "https://business.inquirer.net/627678/psei-rebounds-on-bargain-hunting-6",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T17:26:28+00:00",
+        "preview": "MANILA, Philippines — Local stocks rebounded on Tuesday as investors picked up bargains following the previous session’s decline, with gains on Wall Street also lifting sentiment. The benchmark Philippine Stock Exchange…"
+      },
+      {
+        "title": "DOE pushing for alert-free first half in 2027",
+        "link": "https://business.inquirer.net/627689/doe-pushing-for-alert-free-first-half-in-2027",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-23T02:02:00+00:00",
+        "preview": "MANILA, Philippines — The Philippines may avoid power grid alerts in the first half of 2027 despite the threat of a very strong El Niño, as the government banks on more than 500 megawatts (MW) of added capacity,…"
+      },
+      {
+        "title": "Philippine car sales slumped 15% in November",
+        "link": "https://business.inquirer.net/627658/philippine-car-sales-slumped-15-in-november",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T12:14:13+00:00",
+        "preview": "MANILA, Philippines — Booming electric vehicle sales failed to arrest the broader automotive industry downturn in November, when sales fell 15.1 percent year-on-year amid fewer working days and sluggish economic growth.…"
+      },
+      {
+        "title": "SMC offers P15-B signing bonus for Semirara deal",
+        "link": "https://business.inquirer.net/627654/smc-offers-p15-b-signing-bonus-for-semirara-deal",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T11:49:37+00:00",
+        "preview": "MANILA, Philippines — The consortium backed by Ramon Ang’s power generation units could soon take over the Semirara coal mine after proposing a hefty P15-billion signing bonus, while promising 100 percent of output for…"
+      },
+      {
+        "title": "Peso falls to new record low of 64.237 vs greenback",
+        "link": "https://business.inquirer.net/627576/peso-falls-to-new-record-low-of-64-237-vs-greenback",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T03:05:00+00:00",
+        "preview": "MANILA, Philippines — The Philippine peso fell to a fresh record low on Monday, showing weakness at the start of a busy week of economic data releases and central bank updates before the Christmas break. The local…"
+      },
+      {
+        "title": "Tariff body pushes for 20% safeguard duty on rice",
+        "link": "https://business.inquirer.net/627573/tariff-body-pushes-for-20-safeguard-duty-on-rice",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T02:05:00+00:00",
+        "preview": "MANILA, Philippines — Farm groups welcomed the Tariff Commission’s (TC) recommendation to impose a 20 percent definitive safeguard tariff on imported rice, after the agency concluded that surging overseas shipments pose…"
+      },
+      {
+        "title": "Gokongwei-led JG Summit to acquire 49% stake in DHL Supply Chain Philippines",
+        "link": "https://www.rappler.com/business/jg-summit-stake-dhl-supply-chain/",
+        "source_name": "Rappler — Business (Philippines)",
+        "source_type": "local",
+        "published": "2026-12-22T10:21:43+00:00",
+        "preview": "DHL Supply Chain will retain a 51% stake in the business, allowing it to maintain operational control of its logistics operations in the country"
+      },
+      {
+        "title": "BSP cracks whip on banks mishandling service disruptions",
+        "link": "https://business.inquirer.net/627579/bsp-cracks-whip-on-banks-mishandling-service-disruptions",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T02:55:00+00:00",
+        "preview": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) warned banks that they could face sanctions for failing to meet regulatory requirements during banking disruptions, including promptly notifying clients and…"
+      },
+      {
+        "title": "DOE rejects DMCI Mining’s plea to revive coal contract bid",
+        "link": "https://business.inquirer.net/627582/doe-rejects-dmci-minings-plea-to-revive-coal-contract-bid",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T02:30:00+00:00",
+        "preview": "MANILA, Philippines — Consunji-led DMCI Mining Corp.’s bid to rejoin the auction for the Semirara coal mining contract was rejected on Monday, according to Energy Secretary Sharon Garin. DMCI Mining, a sister firm of…"
+      },
+      {
+        "title": "DTI signs guidelines on EV perks",
+        "link": "https://business.inquirer.net/627572/dti-signs-guidelines-on-ev-perks",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T03:00:00+00:00",
+        "preview": "MANILA, Philippines — The Department of Trade and Industry (DTI) on Monday said the long-delayed guidelines for the government’s P60-billion incentive scheme for electric vehicle (EV) manufacturers had finally been…"
+      },
+      {
+        "title": "‘A Christmas Carol’ and the meaning of generosity",
+        "link": "https://business.inquirer.net/627583/a-christmas-carol-and-the-meaning-of-generosity",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T02:35:00+00:00",
+        "preview": "MANILA, Philippines — Every Christmas, Charles Dickens’ “A Christmas Carol” returns us to Ebenezer Scrooge, whose wealth insulates him from suffering. The novella is not merely a story of personal transformation and…"
+      },
+      {
+        "title": "PH gov’t seals initial 2,000 MW of natural gas-based capacity",
+        "link": "https://business.inquirer.net/627574/ph-govt-seals-initial-2000-mw-of-natural-gas-based-capacity",
+        "source_name": "Philippine Daily Inquirer — Business",
+        "source_type": "local",
+        "published": "2026-12-22T02:25:00+00:00",
+        "preview": "MANILA, Philippines — The Philippine government has identified the potential winning bidders for the country’s first mid-merit natural gas-based power generation capacity auction, securing more than 2,000 megawatts (MW)…"
+      }
+    ]
+  },
+  "article_count": 175,
+  "feed_stats": [
+    {
+      "source_id": "nyt-world",
+      "status": "ok",
+      "count": 54
+    },
+    {
+      "source_id": "nyt-business",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "source_id": "nyt-asia",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "source_id": "nyt-economy",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "source_id": "ft-world",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "source_id": "ft-asia",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "source_id": "ft-global-economy",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "source_id": "wsj-world",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "source_id": "wsj-markets",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "source_id": "economist-finance",
+      "status": "ok",
+      "count": 300
+    },
+    {
+      "source_id": "economist-asia",
+      "status": "ok",
+      "count": 300
+    },
+    {
+      "source_id": "bbc-business",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "source_id": "bbc-asia",
+      "status": "ok",
+      "count": 17
+    },
+    {
+      "source_id": "aljazeera-all",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "source_id": "guardian-business",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source_id": "guardian-asia",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source_id": "scmp-asia",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "source_id": "nikkei-asia",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "source_id": "the-diplomat",
+      "status": "ok",
+      "count": 96
+    },
+    {
+      "source_id": "foreign-policy",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "source_id": "csis",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source_id": "atlantic-council",
+      "status": "ok",
+      "count": 100
+    },
+    {
+      "source_id": "adb-news",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source_id": "stimson",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "source_id": "dawn-business",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "source_id": "brecorder",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "source_id": "daily-star-business",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source_id": "dhaka-tribune",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source_id": "kathmandu-post-money",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "source_id": "businessbhutan",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source_id": "thebhutanese",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source_id": "bhutanlive",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source_id": "mfr-mv",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source_id": "corporatemv",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "source_id": "psmnews",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source_id": "inquirer-business",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "source_id": "bworldonline",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "source_id": "rappler-business",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source_id": "tolonews",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source_id": "khaama",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "source_id": "ariananews",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "source_id": "amu-tv",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source_id": "dawn-world",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "source_id": "thenews-pk",
+      "status": "ok",
+      "count": 50
+    }
+  ]
+}
